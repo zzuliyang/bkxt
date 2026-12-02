@@ -1,0 +1,13 @@
+# 高等院校学生补考管理系统 依赖清单
+# 安装：pip install -r requirements.txt
+
+streamlit>=1.28.0
+pymysql>=1.0.2
+pandas>=1.5.0
+
+# MySQL 8 默认使用 caching_sha2_password 认证，PyMySQL 需要它才能连接
+cryptography>=3.1
+
+# TiDB Cloud 走公网必须 TLS；有此包则用根证书校验证书链，
+# 缺失时退化为“加密但不校验证书”（见 app.py 中 DB_CONFIG 的 ssl 处理）
+certifi>=2023.7.22
